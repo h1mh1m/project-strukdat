@@ -21,4 +21,6 @@ Tujuan utama proyek ini adalah untuk secara visual mendemonstrasikan efisiensi d
 
 * **Compiler C++:** Mendukung standar C++ modern (direkomendasikan GCC atau Clang).
 * **Pustaka SFML (Simple and Fast Multimedia Library):** Diperlukan untuk modul grafis, jendela, dan input.
-* **Lokasi Font:** Pastikan path font (`/home/him/Documents/ProjectStrukdat/src/include/arial.ttf`) sudah benar pada sistem Anda atau ganti dengan path font yang valid.
+* **Lokasi Font:** Pastikan path font sudah benar pada sistem Anda atau ganti dengan path font yang valid.
+
+[Video Demo](https://youtu.be/j3OavGDOjsE)
