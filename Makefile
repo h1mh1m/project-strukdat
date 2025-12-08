@@ -4,7 +4,11 @@
 
 # Compiler settings - Can be customized.
 CC = g++
+<<<<<<< HEAD
 CXXFLAGS = -std=c++11 -Wall
+=======
+CXXFLAGS = -std=c++14 -Wall
+>>>>>>> 1ba18ca (initial commit)
 LDFLAGS = -lsfml-graphics -lsfml-window -lsfml-system
 
 # Makefile settings - Can be customized.
